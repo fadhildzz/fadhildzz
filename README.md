@@ -25,7 +25,6 @@ Graduate student in Informatics at **Telkom University**, working at the interse
 
 ### Connect
 
-- **Portfolio:** [fadhildz.my.id](https://fadhildz.my.id)
-- **LinkedIn:** [linkedin.com/in/username-kamu](https://linkedin.com/in/username-kamu)
-- **Google Scholar:** [Tambahkan link setelah terindeks](https://scholar.google.com)
+- **Portfolio:** [fadhildz.my.id](https://fadhildz.vercel.app)
+- **LinkedIn:** [linkedin.com/in/fadhil-dzikri](https://linkedin.com/in/fadhil-dzikri/)
 - **Email:** delonfadhil@gmail.com
